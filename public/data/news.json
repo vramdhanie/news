@@ -1,0 +1,1716 @@
+{
+  "generatedAt": "2026-12-12T17:05:28.819Z",
+  "failedFeeds": [
+    "Trinidad Express"
+  ],
+  "items": [
+    {
+      "id": 0,
+      "title": "Pilgrims gather in Mexico City for Virgin of Guadalupe feast",
+      "category": "world",
+      "publishedAt": "2026-12-12T16:57:12.000Z",
+      "summary": "Thousands of Catholic pilgrims gathered at the Basilica of Guadalupe in Mexico City carrying images of the Virgin Mary.",
+      "sources": [
+        {
+          "name": "ABC News International",
+          "url": "https://abcnews.com/International/wireStory/catholic-faithful-converge-mexico-city-honor-virgin-guadalupe-138872016"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "title": "Blasts at Serbian explosives factory kill at least 11, injure more than 1,600",
+      "category": "world",
+      "publishedAt": "2026-12-12T16:45:52.000Z",
+      "summary": "A detonation at an explosives factory in a chemical industrial compound near Belgrade triggered a chain reaction early Saturday, damaging houses and forcing evacuations. Officials say at least 11 people were killed and more than 1,600 injured.",
+      "sources": [
+        {
+          "name": "CBS News World",
+          "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/"
+        },
+        {
+          "name": "NBC News World",
+          "url": "https://www.nbcnews.com/world/europe/powerful-explosions-rip-industrial-area-serbia-rcna614184"
+        },
+        {
+          "name": "NPR World",
+          "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds"
+        },
+        {
+          "name": "ABC News International",
+          "url": "https://abcnews.com/International/wireStory/huge-blast-serbian-explosives-factory-injures-forcing-evacuations-138867034"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Police search for two teens who escaped Youth Training Centre",
+      "category": "tt",
+      "publishedAt": "2026-12-12T16:43:48.000Z",
+      "summary": "Police are searching for two boys aged 15 and 16 who escaped from the Youth Training Centre in Arouca and were found missing around 5 pm on December 11.",
+      "sources": [
+        {
+          "name": "CNC3",
+          "url": "https://www.cnc3.co.tt/police-search-for-two-ytc-escapees/?utm_source=rss&utm_medium=rss&utm_campaign=police-search-for-two-ytc-escapees"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Belgian Prime Minister Bart De Wever resigns",
+      "category": "world",
+      "publishedAt": "2026-12-12T16:41:05.000Z",
+      "summary": "Belgium's prime minister Bart De Wever resigned after months of failed negotiations over the country's budget.",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Baby delivered alive after Israeli strike kills parents in Gaza",
+      "category": "world",
+      "publishedAt": "2026-12-12T16:34:15.000Z",
+      "summary": "Doctors at Nasser Hospital delivered a baby boy after an Israeli air strike killed his parents; he is in critical condition with shrapnel near his heart. The latest attacks come shortly after new Israeli Prime Minister Gadi Eisenkot took office.",
+      "sources": [
+        {
+          "name": "CBS News World",
+          "url": "https://www.cbsnews.com/news/baby-delivered-alive-after-israeli-strike-kills-his-parents-gaza/"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Trump orders federal cybersecurity review after AI-fueled attacks on states",
+      "category": "ai",
+      "publishedAt": "2026-12-12T16:10:30.000Z",
+      "summary": "President Trump ordered a federal cybersecurity review as AI-enabled cyberattacks hit US states.",
+      "sources": [
+        {
+          "name": "PBS",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZFg3SjRvV0ZhSGRZeXF2M3pBWEkzUk9HRzI5Z1NMTzBoSmdyenR1a282U2hGdXUwd2NiYjNIUlZxUGU4cDk5c3VYdGRCNkhFc0U5WkJRVmwtbXMxSVlvNUFKb2RvWkhPcGJOcUF0dEJKZUxHdEx6Qmd0cUliTl9IWUpPeDliRmg2SmZjVG5uX1o2cmxhWjdZUFlGRGFuVHJwN0J3dXM4dDFjVlBaTVQybw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Man killed in Solomon Hochoy Highway crash",
+      "category": "tt",
+      "publishedAt": "2026-12-12T15:23:07.000Z",
+      "summary": "Rajiv Ghanesh, 39, of El Socorro died early Saturday after losing control of his vehicle and crashing into a guardrail on the Solomon Hochoy Highway.",
+      "sources": [
+        {
+          "name": "CNC3",
+          "url": "https://www.cnc3.co.tt/man-dies-in-highway-crash-after-night-out/?utm_source=rss&utm_medium=rss&utm_campaign=man-dies-in-highway-crash-after-night-out"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "California Catholics weigh pope's call to resist AI",
+      "category": "ai",
+      "publishedAt": "2026-12-12T15:15:00.000Z",
+      "summary": "Catholics in California, home to much of the AI industry, are grappling with the pope's call to resist the technology.",
+      "sources": [
+        {
+          "name": "Los Angeles Times",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbmRoSlBVQWp6VXlwd1N0Uy1udUJteG9ZbXkyZjJzMV9BbGhMaWlOTlJCdDRMdDc5M2F1T2dVcVJHcDk2RkVOQ0dlVTZWTVpnQUVfZkh5cVpTa3Nwblp5SFRzSmNlUWE1YW9zc2J5b0RQUTlqYVhPeUhxZ2hBaEo5S1J3d3FEZHJENjdIVXI5R2w3M0F4Vl9kZTh3RmJLckJzdDM1LXlGUlRNZXRkb1lJNTlLX2FldFVDZ1JfcFNTdzg3dDA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "California Supreme Court weighs Newsom bid to commute 382 death sentences",
+      "category": "bayarea",
+      "publishedAt": "2026-12-12T15:00:00.000Z",
+      "summary": "The California Supreme Court is considering Gov. Newsom's request to commute the sentences of 382 people on death row; state law requires court approval.",
+      "sources": [
+        {
+          "name": "KQED News",
+          "url": "https://ww2.kqed.org/news/2026/12/12/california-supreme-court-weighs-newsoms-bid-to-spare-382-people-on-death-row/"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Protests across Germany after far-right party wins state governorship",
+      "category": "world",
+      "publishedAt": "2026-12-12T14:59:03.000Z",
+      "summary": "Protesters gathered in about 40 locations across Germany after Tuesday's election of the first governor from a far-right party since the Nazi era, organizers said.",
+      "sources": [
+        {
+          "name": "ABC News International",
+          "url": "https://abcnews.com/International/wireStory/nationwide-protests-place-after-takes-power-german-state-138870606"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Ptolemy emulator brings 3D-accelerated Mac OS 9 and X to Apple Silicon",
+      "category": "technology",
+      "publishedAt": "2026-12-12T14:46:13.000Z",
+      "summary": "Ptolemy is a new emulator that runs Mac OS 9 and Mac OS X with 3D acceleration on Apple Silicon.",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://github.com/dadanobel/ptolemy"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "California AI layoff-reporting law takes effect Jan. 1",
+      "category": "ai",
+      "publishedAt": "2026-12-12T14:25:09.000Z",
+      "summary": "A California law requiring reporting of layoffs related to AI takes effect on January 1.",
+      "sources": [
+        {
+          "name": "Gizmodo",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUzVNNU5ZbjE2bDRoM3ZIVkNhUUswR0oxTjJLZk9VdkhpWHgwSURlYUNLd3IwU3FfSXhuNjh2Yk9VS01yVFpBVFFGOXpjOGJOdTBWbVBHMG1DbEpCb1lHLUc0Njd5ZjBLekRpMmRvblBYV0hZZGU0aERQdDlxMlpyU0hjcTdTajRCTU1OMVJ4ZFFCTHY0RjhHOWhqbEVWaVdrQnpGbFNDMlhGXzg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "One killed in attack on Milwaukee mosque",
+      "category": "world",
+      "publishedAt": "2026-12-12T14:21:38.000Z",
+      "summary": "One person was killed in what authorities described as a targeted attack on a Muslim community at a Milwaukee Islamic center. The 19-year-old suspect, who wore body armour bearing a swastika, was fatally shot by an armed individual.",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Kyiv car bomb kills Ukrainian general as Russian strikes leave 25 dead",
+      "category": "world",
+      "publishedAt": "2026-12-12T14:17:35.000Z",
+      "summary": "A car exploded in central Kyiv on Friday, killing four people including a Ukrainian general; prosecutors called it a Russian terrorist attack. Reuters reports 25 people were killed in separate strikes on buses.",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMU1KYk95V0tLdEVTTDZkd0wxNVJ5TUh1X2xfTnkzd21BRFNUTjZVQWt3dDZ1Smt5Vk9NMmpCZzVncndlUl9qemEtSGZmUzRIRjMwWkVFczA2cDRNaWtuaTdWVy1TMURMaXdoazBjLXRINHZIbG1RLUtYN3Bnb2MyRXJFMTFIdjJTOE54THE2NkxjUUpXSVIwazlJUnJnQQ?oc=5"
+        },
+        {
+          "name": "CBS News World",
+          "url": "https://www.cbsnews.com/video/russian-car-bomb-attack-kills-civilians-military-leaders-ukraine/"
+        },
+        {
+          "name": "NBC News World",
+          "url": "https://www.nbcnews.com/world/ukraine/four-dead-car-explosion-fire-kyiv-ukraine-rcna614037"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Catalan separatist Puigdemont returns to Spain after nine years in exile",
+      "category": "world",
+      "publishedAt": "2026-12-12T14:05:15.000Z",
+      "summary": "Carles Puigdemont, 63, returned to Spain after fleeing to Belgium in 2017 following Catalonia's independence referendum, which was declared unconstitutional. He renewed his call for Catalan independence on his return.",
+      "sources": [
+        {
+          "name": "NPR World",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Strongest evidence yet for rare Higgs boson decay",
+      "category": "science",
+      "publishedAt": "2026-12-12T13:45:03.000Z",
+      "summary": "Physicists found their strongest evidence for a Higgs boson decay occurring about once in 5,000 events, reinforcing the Standard Model and advancing understanding of how particles acquire mass.",
+      "sources": [
+        {
+          "name": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "title": "Cameras reveal whale sharks feed at overlooked depths",
+      "category": "science",
+      "publishedAt": "2026-12-12T13:36:16.000Z",
+      "summary": "Shark-mounted cameras showed whale sharks use diverse feeding strategies, including at depths researchers had overlooked.",
+      "sources": [
+        {
+          "name": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261210215202.htm"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "title": "Senate passes funding bill to avert US government shutdown",
+      "category": "world",
+      "publishedAt": "2026-12-12T13:31:42.000Z",
+      "summary": "The US Senate passed spending legislation already approved by the House, sending the bill to President Trump to avert a government shutdown.",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1pIR0w?oc=5"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "title": "Roman Space Telescope images aftermath of galactic collision",
+      "category": "science",
+      "publishedAt": "2026-12-12T13:10:49.000Z",
+      "summary": "NASA's Roman Space Telescope imaged an ongoing galactic merger in nine hours, showing streams of displaced stars, a torn-apart dwarf galaxy and an active supermassive black hole.",
+      "sources": [
+        {
+          "name": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "title": "Roman Telescope captures 2 million stars in billion-pixel Carina image",
+      "category": "science",
+      "publishedAt": "2026-12-12T12:54:50.000Z",
+      "summary": "NASA's Roman Space Telescope produced a billion-pixel panorama of the Carina Nebula Complex showing more than 2 million stars, captured in nine hours.",
+      "sources": [
+        {
+          "name": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "title": "Punch, the viral baby monkey, dies at Japanese zoo",
+      "category": "world",
+      "publishedAt": "2026-12-12T12:53:17.000Z",
+      "summary": "Punch, an orphaned macaque who drew international attention for clinging to a stuffed toy after being abandoned by his mother, died at Ichikawa City Zoological and Botanical Gardens aged 16 months. Fans gathered at the zoo to mourn him.",
+      "sources": [
+        {
+          "name": "CBS News World",
+          "url": "https://www.cbsnews.com/news/punch-the-monkey-dies-in-japan-zoo/"
+        },
+        {
+          "name": "ABC News International",
+          "url": "https://abcnews.com/International/wireStory/tearful-fans-pray-japanese-zoo-after-punch-orphaned-138867322"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "title": "Ryanair and Jet2 data breaches affect about 575,000 passengers",
+      "category": "world",
+      "publishedAt": "2026-12-12T12:50:42.000Z",
+      "summary": "Three European budget airlines reported data breaches; Ryanair said about 500,000 passengers were affected and Jet2 said 75,000 customers had limited personal data exposed.",
+      "sources": [
+        {
+          "name": "ABC News International",
+          "url": "https://abcnews.com/International/wireStory/airlines-data-half-million-customers-compromised-138868860"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "title": "Canada nears trade deal with India as Carney shifts foreign policy",
+      "category": "world",
+      "publishedAt": "2026-12-12T12:49:18.000Z",
+      "summary": "Prime Minister Mark Carney's pursuit of a trade agreement with India reflects a Canadian foreign-policy shift toward economic interests amid the US trade war, according to a former adviser.",
+      "sources": [
+        {
+          "name": "ABC News International",
+          "url": "https://abcnews.com/International/wireStory/carney-sees-predecessors-diplomacy-preachy-adviser-canada-india-138868896"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "title": "UN may enter new year without a secretary-general",
+      "category": "world",
+      "publishedAt": "2026-12-12T12:40:41.000Z",
+      "summary": "The UN Security Council has yet to agree on the next secretary-general, raising the prospect that the body will be without a leader in the new year.",
+      "sources": [
+        {
+          "name": "NPR World",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6071595/will-the-un-enter-the-new-year-without-a-secretary-general"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "title": "Turnkey space programs now available to countries",
+      "category": "technology",
+      "publishedAt": "2026-12-12T12:11:14.000Z",
+      "summary": "Countries can now buy ready-made space capabilities rather than building national space programs, with implications for geopolitics.",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "title": "Malaysia opens major China-backed rail link",
+      "category": "world",
+      "publishedAt": "2026-12-12T11:42:22.000Z",
+      "summary": "Malaysia opened a major Beijing-backed rail link, with Prime Minister Anwar Ibrahim praising China's trade approach and criticizing US restrictions he says threaten developing economies.",
+      "sources": [
+        {
+          "name": "ABC News International",
+          "url": "https://abcnews.com/International/wireStory/anwar-hails-chinas-fairer-trade-malaysia-opens-major-138867925"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "title": "Death toll from strike on Houthi-run prison in Yemen rises to 41",
+      "category": "world",
+      "publishedAt": "2026-12-12T11:42:16.000Z",
+      "summary": "Health authorities said the death toll from an airstrike on a Houthi-run prison in Yemen climbed to 41 on Saturday.",
+      "sources": [
+        {
+          "name": "ABC News International",
+          "url": "https://abcnews.com/International/wireStory/death-toll-strike-houthi-run-prison-climbs-41-138868235"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "title": "Ethel Caterham, world's oldest person, dies at 117",
+      "category": "world",
+      "publishedAt": "2026-12-12T11:30:27.000Z",
+      "summary": "British supercentenarian Ethel Caterham, the world's oldest person, has died at age 117.",
+      "sources": [
+        {
+          "name": "ABC News International",
+          "url": "https://abcnews.com/International/wireStory/ethel-caterham-worlds-oldest-person-dies-117-title-138868417"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "title": "Ukraine cannot borrow more on international markets under IMF rules",
+      "category": "world",
+      "publishedAt": "2026-12-12T11:22:07.000Z",
+      "summary": "Reuters reports that under IMF rules Ukraine cannot borrow further on international markets without international financial support.",
+      "sources": [
+        {
+          "name": "Українська правда",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YdFlFaU1yOUM1OEo0emwzWFBaNF9ZVEtMcG04WFpWak1XQVRMeEUzS2VOVjlSR0pZU00yUElRNHhPclo1REtnQkNaNEtuU3hVZllhaFI5RkNKNk91SE9oWmI2VzDSAXBBVV95cUxQU0ozMGpOR09CcWlwMFZBTk1iV0dQTnlSN0ZvNVlLSFF5YTBXZmtlNDZUWm9PUVlWZS1INmthZEJYU3dpalJKUHZRalg1S285SUtXYkZHeVZNT2JEX3dyWlk4MjBFNzZwcXItUUNQa3R0?oc=5"
+        },
+        {
+          "name": "logos-pres.md",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCUGJzY0hMOVpaaGtZT1AyV3A3M0RKeTI2TjVwRTFIU3pKcGxiLURIaUZZVTE1Slp6UTJPWDYtQ2NaYjVWd0RJSjhEWnNZV3FtREg0Z2x6TElvVElKTjZtVGw1RUhpVmlINTlIWW5tNVZmeGJIbHc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "title": "Volunteers sought to digitize letters to Arthur C. Clarke",
+      "category": "technology",
+      "publishedAt": "2026-12-12T11:00:57.000Z",
+      "summary": "A project is seeking help transcribing 95,000 pages of letters sent to Arthur C. Clarke, including from astronauts.",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "title": "Trump says Putin agreed to holiday ceasefires in Ukraine",
+      "category": "world",
+      "publishedAt": "2026-12-12T10:46:00.000Z",
+      "summary": "President Trump said Friday that Vladimir Putin agreed to brief ceasefires in Ukraine for the new year and Orthodox Christmas after separate calls with the Russian and Ukrainian leaders, which also covered a planned prisoner swap. Zelenskyy renewed his invitation for Trump to visit Ukraine.",
+      "sources": [
+        {
+          "name": "CBS News World",
+          "url": "https://www.cbsnews.com/news/trump-putin-russia-ukraine-ceasefire-prisoner-swap/"
+        },
+        {
+          "name": "NBC News World",
+          "url": "https://www.nbcnews.com/world/russia/trump-putin-holiday-ceasefires-ukraine-prisoner-exchange-rcna614095"
+        },
+        {
+          "name": "ABC News International",
+          "url": "https://abcnews.com/International/wireStory/zelenskyy-renews-invitation-trump-visit-ukraine-holiday-ceasefires-138867666"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "title": "Apple Store employees accused of signing customers up for trials without consent",
+      "category": "technology",
+      "publishedAt": "2026-12-12T10:14:16.000Z",
+      "summary": "Reports say Apple Store employees have signed customers up for auto-renewing trials without their consent.",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups"
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "title": "Experts warn about AI-enabled toys ahead of holidays",
+      "category": "ai",
+      "publishedAt": "2026-12-12T10:03:32.000Z",
+      "summary": "Experts are raising concerns about AI-enabled toys being sold ahead of the holiday season.",
+      "sources": [
+        {
+          "name": "The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMEk5TTNZOENxTm9oWEF5OG03a29mNjVOX2lpU3IyVkNTQW5nNEJDWDV5WHd2OVNXV21Yc1ZsR3BhblFwdS1WaGFCQm9kcWtfYS04UzNjV216ZG9lWEUzTnhzWHdDRTVmYzBjTVVoVHplNXR4NGlsbk9abjR6d2FVNERscjB1T1g4c3UtNG8wNFEyRTExbTB5LVcxMDJBcktDSE40cXNPSEJEOTdCWEhvVmJFTzQxNlBITFlRajR3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "title": "Electric autorickshaw maker among 2026 Earthshot Prize winners",
+      "category": "world",
+      "publishedAt": "2026-12-12T10:00:00.000Z",
+      "summary": "The makers of an electric autorickshaw that is popular with women drivers were among the 2026 Earthshot Prize winners.",
+      "sources": [
+        {
+          "name": "NPR World",
+          "url": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws"
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "title": "OpenAI releases GPT-6.3 Astra",
+      "category": "ai",
+      "publishedAt": "2026-12-12T08:59:46.000Z",
+      "summary": "OpenAI unveiled its GPT-6.3 Astra model as it competes with Anthropic.",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "title": "Woman killed, 3 injured in Haight-Ashbury hostage situation and fire",
+      "category": "bayarea",
+      "publishedAt": "2026-12-12T07:47:21.000Z",
+      "summary": "A woman was killed and three people injured in a hostage situation and house fire in San Francisco's Haight-Ashbury; police shot the suspect.",
+      "sources": [
+        {
+          "name": "ABC7 Bay Area",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSTY5TEcwRnpwY2g1OFZaMUlhSnpRZGxWSEhDN2VUbzFZU1JOQU41T20wcGg4QURxUXFHY01YT2luNk5xQ3VQNUkyeHhYaC1sNEJaLTlMTnpVSURoaGc1c1ZvRXRKTi1rSXBDcW9EWnhka0U4bGJsQ1V0dVlJOG03dFI0OXZ6d3lfUm9CMnFQNEFST1VpZmRSV19Pa0tHQzRSZ1JOOHNMbDBqMjFEV0cxVWdqMk1aaHpQV1RaTnk1MXd2Z9IBxwFBVV95cUxNcllXRjRsQUhOeFBJVU93VUNoZWFvS0VyN2o4LXFuOFVCd1JuNlkyRGZpaTB4bDhNbTE1V3pnMFZEc2VsTmszVDRpR2ticFltUWVBOFVqU3pMaUFfT295dG92TjJlOFlLVGhEUGg2eUFCcWhuNGxwa3dJbmJHMGRaR21Ncmd1UGRSaGdqa3ZKUUFJa29CeW9WZUxaekc0V0l5cnNjc1Z6clRfeXpmd0Y3Y09uRmtWQU11S1JiR1F6dTZvR0VuOHkw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "title": "Gotye sues Doechii over unlicensed sample",
+      "category": "world",
+      "publishedAt": "2026-12-12T07:42:08.000Z",
+      "summary": "Singer Gotye filed suit claiming his song 'Somebody That I Used To Know' was never properly licensed for use in Doechii's hit 'Anxiety'.",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "title": "1,450 Myanmar nationals repatriated by sea from Malaysia",
+      "category": "world",
+      "publishedAt": "2026-12-12T05:28:53.000Z",
+      "summary": "A group of 1,450 Myanmar nationals sent back from Malaysia arrived in Yangon on Saturday in a second large-scale sea repatriation, despite safety concerns.",
+      "sources": [
+        {
+          "name": "ABC News International",
+          "url": "https://abcnews.com/International/wireStory/1450-myanmar-nationals-arrive-malaysia-2nd-sea-based-138866198"
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "title": "Former inmate returns to Syria's notorious prison",
+      "category": "world",
+      "publishedAt": "2026-12-12T05:28:50.000Z",
+      "summary": "Syrian human rights activist Omar Alshogre returned to Syria for the first time since fleeing to Europe, visiting the prison where he was held and tortured.",
+      "sources": [
+        {
+          "name": "ABC News International",
+          "url": "https://abcnews.com/International/wireStory/former-inmate-returns-syrias-notorious-prison-reliving-torture-138866591"
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "title": "Notes on the TRACE Act",
+      "category": "technology",
+      "publishedAt": "2026-12-12T05:16:54.000Z",
+      "summary": "An analysis of the proposed TRACE Act.",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://neilmacintyre.com/posts/trace-act/"
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "title": "US judge blocks Trump rule ending housing aid for mixed-status families",
+      "category": "world",
+      "publishedAt": "2026-12-12T02:36:32.000Z",
+      "summary": "A federal judge blocked a Trump administration rule that would have ended housing assistance for families with mixed immigration status.",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX1JLemhVanpSb1dnZ1pIdHVPbDV4QWVLS3JlcC1fVWV5N3J5VVdaSWV3Q0ZZX0JtTHVrbjk3eU8yZUstcnRtV0RmZFh6RVhuNWlHOF9oSDU1a2oyN0c5QmU1cnlWb1BWMUYwUnNjWG1nQXRhbjgzRFU0bTZxdlNvbWhMUHhvSXRYRzBzcjVvLUpybjFNaHJYemJueTRTRWJuRHA0SDZtbldKMnpRaGdrR0N4RmZWUEw2RVgzV3lR?oc=5"
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "title": "Teen nears 20 days on hunger strike against SF AI company",
+      "category": "bayarea",
+      "publishedAt": "2026-12-12T01:35:35.000Z",
+      "summary": "A teenager has gone almost 20 days without food in a protest against a San Francisco-based AI company.",
+      "sources": [
+        {
+          "name": "KRON4",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUmYtRS1vZGo5UzM4UG13TU1QRmJteUF1OEtWNGRaR3h2RVpNdE9rbTJXaVF0YWxpUU1QbEM5Z19FbkhNbU1sM2Z6QUR3YTVzNFd0aUhNeGRqdk9sZmRVY2JoWDRTVE5qZWFyNzRKeHpqME5SSGh5VjBhZ3VHWmN1ZTIwSlJ4VnZsWFREb29tcEEyeVNsNjBkQnBGRFF2cXRzb1JlQW5vNG9abU9mQ1VTTEJyV2JlMUwwa1HSAb8BQVVfeXFMTTRwOGJna2pGdVdXQjZGd1BjMTVsRjlwTlBrWTQ5NDZKM0NkdmVTcVdkOWFUN3ZqQXhvWmdqOTZDbGtLUXdRc0VpUnhnQk9iZnBkb3hVaXFnWHFjb1RndmZlSWdueUo3TlpxUlRkalVwNWU0QmpwMC0xbHhGWWxRZlFKekU1UU1vMjVkdHhKcmgxOWYyQlp6TldmemJvaVRJRHBGS3QwSXo5b01Lbm0xNFBlcEgtdzk3dF9MRU5hQTA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "title": "Court lets police hold $2M seized from Rowley's home for three months",
+      "category": "tt",
+      "publishedAt": "2026-12-12T01:30:02.000Z",
+      "summary": "The Chief Magistrate granted the State's application for police to retain over $2 million in local and foreign currency seized from Keith Rowley's Goodwood Park home for three months.",
+      "sources": [
+        {
+          "name": "CNC3",
+          "url": "https://www.cnc3.co.tt/setback-for-rowleychief-magistrate-grants-states-application-for-cops-to-retain-2m-seized-from-former-pms-goodwood-park-home-for-3-months/?utm_source=rss&utm_medium=rss&utm_campaign=setback-for-rowleychief-magistrate-grants-states-application-for-cops-to-retain-2m-seized-from-former-pms-goodwood-park-home-for-3-months"
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "title": "Elder and British KC retained for police in Rowley seizure matter",
+      "category": "tt",
+      "publishedAt": "2026-12-12T01:29:58.000Z",
+      "summary": "The Attorney General confirmed Pamela Elder SC and British King's Counsel Richard John Thomas have been retained to represent police in the seizure matter.",
+      "sources": [
+        {
+          "name": "CNC3",
+          "url": "https://www.cnc3.co.tt/ag-confirms-elder-british-kc-retained-for-rowley-seizure-matter/?utm_source=rss&utm_medium=rss&utm_campaign=ag-confirms-elder-british-kc-retained-for-rowley-seizure-matter"
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "title": "Fire officers seek 11% wage increase, reject 5% offer",
+      "category": "tt",
+      "publishedAt": "2026-12-12T01:29:56.000Z",
+      "summary": "The Fire Service Association is seeking an 11 per cent wage increase for 2020–2022 and has rejected the Chief Personnel Officer's 5 per cent offer.",
+      "sources": [
+        {
+          "name": "CNC3",
+          "url": "https://www.cnc3.co.tt/fire-officers-push-for-11-wage-increase-reject-cpos-5-offer/?utm_source=rss&utm_medium=rss&utm_campaign=fire-officers-push-for-11-wage-increase-reject-cpos-5-offer"
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "title": "PNM figures and Mason Hall residents question motive of Rowley searches",
+      "category": "tt",
+      "publishedAt": "2026-12-12T01:29:52.000Z",
+      "summary": "PNM officials Faris Al-Rawi and Kareem Marcelle questioned the motive behind the police searches, and neighbours of Rowley's Mason Hall home suggested the probe is politically motivated.",
+      "sources": [
+        {
+          "name": "CNC3",
+          "url": "https://www.cnc3.co.tt/al-rawi-marcelle-question-motive-behind-rowley-searches-opr-raid/?utm_source=rss&utm_medium=rss&utm_campaign=al-rawi-marcelle-question-motive-behind-rowley-searches-opr-raid"
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "title": "Beckles says PNM has nothing to hide over party finances",
+      "category": "tt",
+      "publishedAt": "2026-12-12T01:29:49.000Z",
+      "summary": "Opposition Leader Pennelope Beckles said the PNM has nothing to hide on financial accountability but did not say whether any of the roughly $2.1 million found was party money.",
+      "sources": [
+        {
+          "name": "CNC3",
+          "url": "https://www.cnc3.co.tt/beckles-pnm-has-nothing-to-hide-over-party-finances/?utm_source=rss&utm_medium=rss&utm_campaign=beckles-pnm-has-nothing-to-hide-over-party-finances"
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "title": "PM says she learned of Rowley raid through social media",
+      "category": "tt",
+      "publishedAt": "2026-12-12T01:29:46.000Z",
+      "summary": "Prime Minister Kamla Persad-Bissessar said she has no details of the police investigation into Keith Rowley and learned of the raid when staff alerted her to social media posts.",
+      "sources": [
+        {
+          "name": "CNC3",
+          "url": "https://www.cnc3.co.tt/pm-has-no-details-on-rowley-probe-i-learnt-of-raid-through-social-media/?utm_source=rss&utm_medium=rss&utm_campaign=pm-has-no-details-on-rowley-probe-i-learnt-of-raid-through-social-media"
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "title": "Integrity Commission unsure whether Rowley's declarations need review",
+      "category": "tt",
+      "publishedAt": "2026-12-12T01:29:44.000Z",
+      "summary": "Integrity Commission chairman Haydn Gittens said he cannot yet determine whether the cash found at Rowley's home warrants re-examining his financial declarations.",
+      "sources": [
+        {
+          "name": "CNC3",
+          "url": "https://www.cnc3.co.tt/integrity-commission-uncertain-whether-rowleys-declarations-warrant-review/?utm_source=rss&utm_medium=rss&utm_campaign=integrity-commission-uncertain-whether-rowleys-declarations-warrant-review"
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "title": "DeepSeek weighs $250 billion IPO valuation",
+      "category": "ai",
+      "publishedAt": "2026-12-12T01:06:32.000Z",
+      "summary": "Chinese AI company DeepSeek is considering an initial public offering at a valuation of about $250 billion, Reuters reports.",
+      "sources": [
+        {
+          "name": "The Defiant",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVEF2aVNjQ3NDa0hTdTFUOURhVnAzd18zYlBtUE5jUTNYTnRZcTVueEE2T3pQbXNZUUV2bEFYZXNSUGxvTnBGcDFPNXpnbldsOWg0ZE9CVTlPZEtkaHRCU25mVWRpSDdGdzVNaWpHMHFMa29FTzRFOUFpRUVBVVBqTXpldFJEcnE5cFhj?oc=5"
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "title": "Contra Costa residents call for audit of Flock camera system",
+      "category": "bayarea",
+      "publishedAt": "2026-12-12T01:03:41.000Z",
+      "summary": "Residents and officials want an audit of Contra Costa's Flock license-plate system; the Sheriff's Office says it knows of no data sharing but has not addressed out-of-state searches recorded in 2025.",
+      "sources": [
+        {
+          "name": "KQED News",
+          "url": "https://ww2.kqed.org/news/2026/12/11/contra-costa-residents-officials-call-for-audit-of-flock-system/"
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "title": "Venus rocks may hold evidence of a watery past",
+      "category": "science",
+      "publishedAt": "2026-12-12T00:41:38.000Z",
+      "summary": "Researchers using a NASA chamber that recreates Venus surface conditions found its atmosphere can transform water-bearing minerals, suggesting rocks may preserve clues to a wetter past.",
+      "sources": [
+        {
+          "name": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209060238.htm"
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "title": "KQED's Scott Shafer retires after nearly 30 years",
+      "category": "bayarea",
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "summary": "Longtime KQED politics reporter and host Scott Shafer is retiring after nearly three decades.",
+      "sources": [
+        {
+          "name": "KQED News",
+          "url": "https://ww2.kqed.org/news/2026/12/11/scott-shafer-signs-off-after-nearly-30-years-at-kqed/"
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "title": "SF parents seek Mandarin immersion school but no campus volunteers space",
+      "category": "bayarea",
+      "publishedAt": "2026-12-11T23:39:34.000Z",
+      "summary": "San Francisco parents are pushing for a Mandarin immersion school, but no existing school community wants to give up its campus.",
+      "sources": [
+        {
+          "name": "The San Francisco Standard",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGhIR3ZDcGVsdWZaa2Vhc09KNXRJWjA1ZXJHQThRX2Q1Y2R4bGxLekpUd2lack5kcm5CX3oycVNGdERXYUh0T0V2VWl6UTV3M0tnckNYc3JMMzRxR1J3bW1wVFpNWXY3dVNNcmhHR1pBSUZuWDhHbGZld0EtZENvdElnNGs2RTZOZi1qODdwdk1WZ3RsM29EX0dmS2hkWk54b0xGVmhmUlVJWEE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "title": "Bay Area temperatures to drop further, SF could reach the 30s",
+      "category": "bayarea",
+      "publishedAt": "2026-12-11T23:24:05.000Z",
+      "summary": "Colder weather is forecast for the Bay Area, with San Francisco lows possibly in the 30s.",
+      "sources": [
+        {
+          "name": "San Francisco Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNakJGN0lMelhOUHBoLTJfOEI1RlhtbmRnNXpWbHdTXzY5SmM5ZzVsTldDWF9XU0RtMUtnbHZ6bGt6eTQyN3JFNmdBN05reWo4YzBpZ09LX09fUzBJd2hSOFNSZ2pRa3ZtVkwxMENjRjd1N01LakdhMW50eXhxNEhuR1hkZGVDd09zaHR6cno3UHdibUJROGNFYUd2aw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "title": "San José speed cameras begin issuing warnings Dec. 14",
+      "category": "bayarea",
+      "publishedAt": "2026-12-11T23:17:44.000Z",
+      "summary": "More than half of San José's 66 automated speed cameras will issue $0 warnings starting Monday, Dec. 14, with the rest starting in January.",
+      "sources": [
+        {
+          "name": "KQED News",
+          "url": "https://ww2.kqed.org/news/2026/12/11/san-jose-launches-its-automated-speed-cameras-heres-where-theyll-be/"
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "title": "Cosmopolitan v5.0 released",
+      "category": "technology",
+      "publishedAt": "2026-12-11T23:10:41.000Z",
+      "summary": "Version 5.0 of Cosmopolitan has been released.",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0"
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "title": "Man survives two hours in cold ocean near SF without life jacket",
+      "category": "bayarea",
+      "publishedAt": "2026-12-11T22:48:57.000Z",
+      "summary": "A man survived about two hours in frigid ocean water near San Francisco without a life jacket.",
+      "sources": [
+        {
+          "name": "SFGATE",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNem5NVEFxVHUtVngyZkxlaVNnM1lzaDN4T0ZWWmNiZFkzSGFnUklGV0paNlVTQ3FKcVJOaHR3dWF0UHJ0NmMwbG0zQVExSE92ckxmaVBrMFhfUzdWbVl5TWtycEtySHBlOTNRQmtRM2FoUGExWHoxOG41NW04bzZ0RTdB?oc=5"
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "title": "US healthcare CEOs took home $4.3 billion, report finds",
+      "category": "technology",
+      "publishedAt": "2026-12-11T22:44:19.000Z",
+      "summary": "A Stat analysis of realized gains for more than 350 healthcare CEOs found they took home $4.3 billion.",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/"
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "title": "Mediators set up de-escalation channels ahead of US-Iran talks",
+      "category": "world",
+      "publishedAt": "2026-12-11T22:44:11.000Z",
+      "summary": "Mediators have established de-escalation channels ahead of planned talks between the United States and Iran, according to a source.",
+      "sources": [
+        {
+          "name": "EnergyNow.com",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbW9XY1RIS0dyRHREWmRIQThiVmp4RklrTmJlOXhoMHVPcFhMOUNqVzBWY2NqY24xVjh0TTM0YmZDZXJzNDF1WHFkTTdEZHlzTzVuWlRGUHNRNG4zY3NZcnMwQkQ2MlRQMFhCLUY0eG9UVl9VQ245d3d0LVZGMmFzb29mVWJnU3dCREF6azlmbi1IaldNVHZqTFBXWTRrd2hIbUtfTktORE4?oc=5"
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "title": "Court blocks punishment of Senator Mark Kelly over troop remarks",
+      "category": "world",
+      "publishedAt": "2026-12-11T22:42:04.000Z",
+      "summary": "A US court blocked the punishment of Senator Mark Kelly over remarks he made about troops.",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQREhGdnFxQXBnWngyaGFrR0Q4Rkp5ZU00TFZYTHpUSDlHbVZ5MGtPV0x6NjgzSzJFV0VSRU9ZU3duV2JtcENKU0VzRHFxRE4tZHFrVjdQTTNVUHhkSG82NzcxeEVFZFZ6dHpqT0tOb3cxTHhqQmdteGJEX0VDSDVNRjNmOEhTU01SZVlBNG9uczNwb0ppYTNmUjFEbjUydjl2bnJUeTRZVlJQUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "title": "Former Russell City residents seek lawyers over county redress fund",
+      "category": "bayarea",
+      "publishedAt": "2026-12-11T22:41:15.000Z",
+      "summary": "Alameda County is preparing payments to former Russell City residents, but timing and amounts remain unclear, leading some to seek legal help.",
+      "sources": [
+        {
+          "name": "KQED News",
+          "url": "https://ww2.kqed.org/news/2026/12/11/frustrated-with-county-redress-fund-former-russell-city-residents-look-to-lawyers-for-support/"
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "title": "Discord replaces Electron with Rust-based client",
+      "category": "technology",
+      "publishedAt": "2026-12-11T22:24:07.000Z",
+      "summary": "Discord is moving from Electron to a new Rust-based client, Discord Phoenix, promising faster load times and lower memory use.",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/"
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "title": "US drawn with Sweden in Group H for 2027 Women's World Cup",
+      "category": "world",
+      "publishedAt": "2026-12-11T22:05:31.000Z",
+      "summary": "The US will face Sweden and two other teams in Group H at the 2027 FIFA Women's World Cup, which begins in Brazil next June.",
+      "sources": [
+        {
+          "name": "NPR World",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027"
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "title": "Detecting unreported random number generation in scientific papers",
+      "category": "technology",
+      "publishedAt": "2026-12-11T21:40:53.000Z",
+      "summary": "A method is described for detecting random number generation that scientific papers fail to report.",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://moreisdifferent.blog/p/detecting-random-number-generator"
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "title": "Houthis threaten attacks on Riyadh financial district and Jeddah port",
+      "category": "world",
+      "publishedAt": "2026-12-11T21:35:59.000Z",
+      "summary": "Yemen's Houthis threatened to attack Riyadh's financial district and the port of Jeddah in Saudi Arabia and told Riyadh residents to evacuate.",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeVlSc1VxNUZod1FSNVZtY2F0SkhSbU1yRWpfLTRTSjBaWS1Sd0R5VHN6ZjFaaEx0SEJZako2ODdVeU1UaWF4OHNmT2h1MEJsV2FHcTZyTE1oYXUyUUNseEVFZV9QbW5odU56LXI2eF9naEg3WUxmcHYzUExLaTlxTEljNkl6YXNMT2dGOG80V2xxMlYzQmRvd1V0UHVzUjNYUTFQTmFPOERVcFpjdFRIeg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "title": "Portable Markdown proposed as a PDF alternative",
+      "category": "technology",
+      "publishedAt": "2026-12-11T21:32:56.000Z",
+      "summary": "Portable Markdown is proposed as an alternative format to PDF.",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://portablemarkdown.com"
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "title": "Ecopetrol to explore production at 10 Venezuelan oil fields",
+      "category": "world",
+      "publishedAt": "2026-12-11T21:22:33.000Z",
+      "summary": "Colombia's state oil company Ecopetrol agreed to explore production at 10 oil fields in Venezuela.",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYmpHSldON1NLMDlRSzlUNndpS0hXSnFXUlhjRWk4RW43c0F0enJBa0hkNVp4NzJvU1FXdU8zTzJ3c1dRbWFjbGpzTy0yNXMwRDRKcllwMTF5emdCcDFlN2JEY1EtTzl3YW5nQkFYZE1fWVVwZ1VGd3B2Y2pvNzhUcm9kZUlvWFBmaGhTWF9lckJPNnN2Z0psQ3ZzaDR1MFF2OUtFeU1hNkNsaXBoay0tekZkS1ljcmgyMnNlOFNnMA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "title": "VMware requires verified logins to access support articles",
+      "category": "technology",
+      "publishedAt": "2026-12-11T21:21:37.000Z",
+      "summary": "Broadcom's VMware now requires 'entitlement-verified logins' to read support articles, which the company says boosts platform security.",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/"
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "title": "California officials criticize federal threat to Coastal Commission funding",
+      "category": "bayarea",
+      "publishedAt": "2026-12-11T21:21:16.000Z",
+      "summary": "A federal review listed policy changes the California Coastal Commission must make or risk losing $3.2 million in annual funding, drawing criticism from state officials.",
+      "sources": [
+        {
+          "name": "KQED News",
+          "url": "https://ww2.kqed.org/news/2026/12/11/california-officials-blast-trump-over-coastal-commission-funding/"
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "title": "Brazil warns EU of retaliation if Anglo-MMG nickel deal is blocked",
+      "category": "world",
+      "publishedAt": "2026-12-11T21:04:21.000Z",
+      "summary": "Brazil has warned the European Union it could retaliate if the EU blocks the Anglo American–MMG nickel deal, sources say.",
+      "sources": [
+        {
+          "name": "DatamarNews",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSmJDVkJjeDNGeWRjOGpUcURBMGl6T1ZyX18zanpCa1VfWWpKU0d0OTRnTmlrSkROd085SUVUU1o5Qk01OHVLdXdJY1dTZXN2bDREcTZBZ1U0dm1FbC1TMmI0RWFpR1NoUlV2SkJvMmJDeGdwTFJSR2RETnF5NWRDVnV2SjlHMncwODc0Mjc5Mnk0R3cxX01zbU85aGQ3Y1AyTTZxVzY0Vm94NE4yQ2ZZRTFR?oc=5"
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "title": "T&T and Caribbean Tourism Organization align on tourism and air links",
+      "category": "tt",
+      "publishedAt": "2026-12-11T20:27:39.000Z",
+      "summary": "Trinidad and Tobago is working with the Caribbean Tourism Organization to grow tourism and improve regional air connectivity.",
+      "sources": [
+        {
+          "name": "Caribbean Journal",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5fT3ppSHRQMnZPbDhqZlZtRzdUX2FUUWpEdTdRR2dTQUpXdjhNS3V3Y04wdVEzb2tmNlo0OWhhM0hwTnIweVNsT3I5NUJwbnIyVkVOd2toQXRIS0tEYTlqaS1UYVl3eGVYSmtN?oc=5"
+        },
+        {
+          "name": "Travel Pulse",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTTNzUGRvNzQ3VjFOSzdsTUxUZi1kaDdrQjE3cTNxalFHSDNEU09IUnItOXluSnp3dWh1UFRUay1KOTZTSXN0OFB1T3dwX3JSXzlkX1JnbkRQU3VEWF9nbFVQN2tuSC1yZV9vSm9sSEdvbkpTTVhmR18yY3NPcTNDaWZpSWdLN0VmcE91VzNJVXRWUFhSQnZfUFVNYlZLc3FWS2VIcTExRWo?oc=5"
+        },
+        {
+          "name": "Breaking Travel News",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRWFLa3pMSkNYMDJTVkdEazBuUGxkaF9ldmNpUkJRSFl6V3loUUY3NHFFVkphZE9BU01nVHl5V0FWcmtUb0x4eGpOSC13YzU0VGx1emJIY2E2bmZNVWd0MUpuOUd2ZUlYRjFTY0ZzWlVpUXR6RUJtd1FqWlZNMG56NjVtbkRWQWxFWWVMSmxtc1RSTFNWaURUTDlGaXNrTmNlNGdORzlzZmNwOHhxa0U0N2djdk13TnNwbHc0WEMtaW8xdw?oc=5"
+        },
+        {
+          "name": "Travel Market Report",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTnRzNGJFNi1CZ2phRTQ4eXAwXzdoT3ZxODhVa2k2SG9yVXRyMnQ5WkxZUGY0OVRrS0NodGhFbDNYN1lPQWlpQXFYY3NzOWxLN3BRVlpPUFBhNW9VbFZ3ald0YUNRc2ZncjFENXpUay1meUhPbHh5ODh1ZFQ4NG10cUVOVUVyYzY5a2NOQzgxYTd5ZEtuZUYzc1FlalhVRVRVcjJzdndIc3dLMlR0ZUtNUUU3WXhJQkVrWUhkTWl6RG1lVEluYVZmUU85bFJDampTQ2Ywc2F3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "title": "Former Becerra and Newsom aide Dana Williamson sentenced to prison",
+      "category": "bayarea",
+      "publishedAt": "2026-12-11T20:18:58.000Z",
+      "summary": "Dana Williamson, who pleaded guilty to taking part in a scheme to steal Xavier Becerra's campaign funds, was sentenced to federal prison.",
+      "sources": [
+        {
+          "name": "KQED News",
+          "url": "https://ww2.kqed.org/news/2026/12/11/former-becerra-newsom-aide-sentenced-to-federal-prison/"
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "title": "Three bodies found in Los Altos home",
+      "category": "bayarea",
+      "publishedAt": "2026-12-11T20:18:27.000Z",
+      "summary": "Los Altos police are investigating after three bodies were found inside a home; they say there is no ongoing threat to the public.",
+      "sources": [
+        {
+          "name": "KQED News",
+          "url": "https://ww2.kqed.org/news/2026/12/11/3-bodies-found-inside-south-bay-home-police-still-investigating/"
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "title": "Dell shares fall as Nscale financing problems halt AI data center project",
+      "category": "ai",
+      "publishedAt": "2026-12-11T20:17:52.000Z",
+      "summary": "Dell shares slid after financing problems at Nscale put an AI data center project on hold.",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc1JfM3hOS240T1BkQTdwYjktWFRTMHNRcXl5RjJzODBFRkpfejNhWTBmaERvcEwyX08tNUpNaHo2bThPa3BxQnpUWE5WZHY3bWpjNm5Qa3cxa213UGMzb082SXJudkFROXdXOXpXTGpKVzByRDc5ME5yTHp1RmZKejVqNjlmVndxTnp2eFM3ekNCTlp6M19EWGJ0NjBWeHpJdEp0Y2l4TjF6NUF6UWRXaXMzcTFYRGc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "title": "NASA power-cycles Voyager 1 after communications stop",
+      "category": "technology",
+      "publishedAt": "2026-12-11T20:07:30.000Z",
+      "summary": "NASA attempted to restore contact with Voyager 1, now more than one light-day from Earth, by turning systems off and on again after the spacecraft stopped communicating.",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/"
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "title": "Bay Area events honor Jacky Liang",
+      "category": "bayarea",
+      "publishedAt": "2026-12-11T20:06:24.000Z",
+      "summary": "San Francisco, San José, Sacramento and other cities are holding events Saturday honoring Jacky Liang, whose killing has renewed concern about anti-Asian violence.",
+      "sources": [
+        {
+          "name": "KQED News",
+          "url": "https://ww2.kqed.org/news/2026/12/11/we-are-all-jacky-liangs-killing-reopens-wounds-of-anti-asian-violence-in-bay-area/"
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "title": "Developers say Fed rate hike makes SF housing harder to build",
+      "category": "bayarea",
+      "publishedAt": "2026-12-11T19:52:12.000Z",
+      "summary": "San Francisco developers say the Federal Reserve's interest-rate increase makes housing projects harder to finance.",
+      "sources": [
+        {
+          "name": "Mission Local",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZWRRVHF2aXJSWjZjYjczeVIxdEVzaWRwdjlGblF1TDNVSXh6ejA0TTQ2WGRLLTVPV2NVUEJ1SzN1QWJlaXJ3SHRXbVMxZ1IyZWRla2hzRVBWQnNXdGxITXk5bEc4Tjduam1Wb0t1VE1ueFRsa2VPZVY1dFpOdjBvS192V3NUNERHNGFMTWxoNUc3bFhhTHc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "title": "CDC reports all measles deaths after some were removed from data",
+      "category": "science",
+      "publishedAt": "2026-12-11T19:49:32.000Z",
+      "summary": "The CDC now reports all measles deaths after some had been deleted from its data under RFK Jr.; state epidemiologists adopted a unified definition for measles deaths.",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/"
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "title": "SF supervisors move to cut transfer tax on high-value property sales",
+      "category": "bayarea",
+      "publishedAt": "2026-12-11T19:44:43.000Z",
+      "summary": "San Francisco supervisors are moving to reduce taxes on high-value property sales as the city falls short of housing goals.",
+      "sources": [
+        {
+          "name": "KQED News",
+          "url": "https://ww2.kqed.org/news/2026/12/11/san-francisco-supervisors-move-to-cut-taxes-on-high-value-property-sales/"
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "title": "Eritrea threatens UK with reciprocal measures over visa ban",
+      "category": "world",
+      "publishedAt": "2026-12-11T19:32:10.000Z",
+      "summary": "Eritrea's government threatened 'reciprocal measures' against the UK over a visa ban, accusing the Home Secretary of misrepresenting its position on migrant returns.",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "title": "Delivery drone noise complaints rise as service expands in US",
+      "category": "technology",
+      "publishedAt": "2026-12-11T19:25:36.000Z",
+      "summary": "FAA data shows noise complaints are increasing as delivery drones reach more US cities.",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/"
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "title": "Geminid meteor shower peaks Dec. 13–14",
+      "category": "science",
+      "publishedAt": "2026-12-11T19:22:50.000Z",
+      "summary": "The Geminid meteor shower, which originates from an asteroid rather than a comet, peaks Dec. 13–14 with up to 50 meteors per hour and little moonlight interference.",
+      "sources": [
+        {
+          "name": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm"
+        },
+        {
+          "name": "KQED News",
+          "url": "https://ww2.kqed.org/news/2026/12/11/meteors-are-coming-this-weekend-heres-how-to-watch-the-geminid-meteor-shower/"
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "title": "FCC repeal of TV ownership cap to take effect after court denies stay",
+      "category": "technology",
+      "publishedAt": "2026-12-11T19:05:47.000Z",
+      "summary": "A court denied a request to stay the FCC's repeal of the national TV ownership cap, saying no harm is imminent, though it has not ruled on the repeal's legality.",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/trump-fcc-repeal-of-tv-ownership-cap-to-take-effect-as-court-denies-stay-request/"
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "title": "Pakistan warns US of 25 militant groups operating from Afghanistan",
+      "category": "world",
+      "publishedAt": "2026-12-11T19:01:59.000Z",
+      "summary": "Pakistan's interior minister told a visiting senior US official that 25 militant groups operate in Afghanistan and that cooperation among them could threaten security beyond the region.",
+      "sources": [
+        {
+          "name": "ABC News International",
+          "url": "https://abcnews.com/International/wireStory/pakistan-warns-us-threat-25-militant-groups-operating-138854582"
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "title": "White House to proceed with hearing for Fed governor Cook",
+      "category": "world",
+      "publishedAt": "2026-12-11T18:55:41.000Z",
+      "summary": "The White House will go ahead with a hearing for Federal Reserve Governor Lisa Cook despite objections from her lawyer.",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOFV6ajJXdjZOV1ZrbFJ1WlZVOXlnVHdEcUdRSUp4QzFvaGNFbzAwMC1DeVpQNHlDVXBmUEhiZGpmWThsOGtad3FuWkVWMmJzM2RYOUV4Z0pTdVB5Rlcwb19MSFBqdm56OXNIdVUzaWM3REtJT01PXzE5UXk0RXpaNVRxRDhESlpmRVhtTlhkYjQ1NEc5YjZxOFNpSXN6QU5FT2RYejZNV0R1OUxOWl8xYmNZckJURWlLdGo2X3ZQNA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "title": "myQ revises terms after seeking irrevocable rights to user footage",
+      "category": "technology",
+      "publishedAt": "2026-12-11T18:41:06.000Z",
+      "summary": "myQ revised its terms of service after previous terms required users to allow their camera footage to be used for AI training.",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/"
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "title": "Guggenheim Abu Dhabi opens to the public",
+      "category": "world",
+      "publishedAt": "2026-12-11T18:26:52.000Z",
+      "summary": "The Guggenheim Abu Dhabi museum opened 20 years after its inception, showing regional works alongside major modern artists.",
+      "sources": [
+        {
+          "name": "NPR World",
+          "url": "https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art"
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "title": "Napoleon's Marengo sword sells for €3.16m but must stay in France",
+      "category": "world",
+      "publishedAt": "2026-12-11T17:48:41.000Z",
+      "summary": "A sword said to have been carried by Napoleon at the Battle of Marengo sold at auction for €3.16 million and must remain permanently in France.",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "title": "US military strike on alleged narco sub kills two",
+      "category": "world",
+      "publishedAt": "2026-12-11T17:48:20.000Z",
+      "summary": "The US military destroyed an alleged narcotics submarine, killing two people, in the second strike this week on a suspected trafficking vessel after one was sunk in the Caribbean on Sunday.",
+      "sources": [
+        {
+          "name": "CBS News World",
+          "url": "https://www.cbsnews.com/news/us-military-strikes-narco-sub-eastern-pacific-killing-2/"
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "title": "AI disrupts Bay Area video game industry",
+      "category": "bayarea",
+      "publishedAt": "2026-12-11T17:36:56.000Z",
+      "summary": "Developers say AI-generated games are crowding the market and AI demand is causing hardware shortages for game makers and players.",
+      "sources": [
+        {
+          "name": "KQED News",
+          "url": "https://ww2.kqed.org/news/2026/12/11/love-it-or-hate-it-ai-is-pummeling-the-bay-areas-video-game-industry/"
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "title": "Iran orders second nationwide shutdown in a week to save fuel",
+      "category": "world",
+      "publishedAt": "2026-12-11T17:09:57.000Z",
+      "summary": "Iran ordered its second nationwide shutdown in a week as part of efforts to conserve fuel.",
+      "sources": [
+        {
+          "name": "CBS News World",
+          "url": "https://www.cbsnews.com/news/iran-saudi-arabia-houthis-second-shutdown-threaten-financial-district/"
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "title": "Maldives declares national disaster as Cyclone Kaani hits after Sri Lanka floods",
+      "category": "world",
+      "publishedAt": "2026-12-11T17:03:26.000Z",
+      "summary": "The Maldives declared a state of national disaster as Cyclone Kaani struck, after the storm triggered floods in Sri Lanka.",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "title": "Georgian activists protest new stray dog law",
+      "category": "world",
+      "publishedAt": "2026-12-11T16:39:31.000Z",
+      "summary": "Georgia's parliament approved animal welfare legislation that activists say will make it easier to euthanize stray dogs, prompting protests.",
+      "sources": [
+        {
+          "name": "ABC News International",
+          "url": "https://abcnews.com/International/wireStory/georgian-animal-activists-protest-new-legislation-control-stray-138850119"
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "title": "Study finds beer and sharing a bed increase mosquito bites",
+      "category": "science",
+      "publishedAt": "2026-12-11T16:25:10.000Z",
+      "summary": "Research suggests drinking beer and sleeping next to others increase mosquito bites.",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/"
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "title": "AI models resolve major open problems in mathematics",
+      "category": "ai",
+      "publishedAt": "2026-12-11T16:15:03.000Z",
+      "summary": "Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry and number theory.",
+      "sources": [
+        {
+          "name": "Quanta Magazine",
+          "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "title": "Astronomers may have spotted first exomoons",
+      "category": "science",
+      "publishedAt": "2026-12-11T16:08:58.000Z",
+      "summary": "Astronomers may have detected the first moons orbiting a planet outside the solar system, though it is unclear whether that planet orbits a star.",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/"
+        }
+      ]
+    },
+    {
+      "id": 97,
+      "title": "Musk's Tennessee AI datacenter pollution plume visible from space",
+      "category": "ai",
+      "publishedAt": "2026-12-11T16:07:00.000Z",
+      "summary": "Elon Musk's Tennessee datacenter is producing a plume of air pollution detectable from space, The Guardian reports.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWFJKZ2tLbk9xVEpTcDFieFp3cHJQM1JYTUFOWmdhSEo5aXpySi1Zd0t6S0xVTGwwY21OSkxGMDdmTEFrOEoyRE5DVTBnSHA4TzdUZWFTUzVhOXFYTmJxNjFpQUEzbDVOczZ1eUZpVGNQMXhVVi1Da1RGNVl3NzNKaVpPbl8tMHFhUmhoWkx3RC1MMUt4TElVNjFpX1hjVzFPemxV?oc=5"
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "title": "Trump predicts better Israeli foreign relations under Eisenkot",
+      "category": "world",
+      "publishedAt": "2026-12-11T15:15:00.000Z",
+      "summary": "President Trump said \"it was time\" for Netanyahu to go and predicted Israel will have better relations with the world under new Prime Minister Gadi Eisenkot. U.S. Ambassador Mike Huckabee said Eisenkot will likely visit the White House within weeks.",
+      "sources": [
+        {
+          "name": "CBS News World",
+          "url": "https://www.cbsnews.com/news/trump-netanyahu-israel-foreign-relations-eisenkot/"
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "title": "German children allowed to keep €28,000 of gold jewellery found in woods",
+      "category": "world",
+      "publishedAt": "2026-12-11T15:11:21.000Z",
+      "summary": "Children who found gold jewellery worth €28,000 hidden in a glass jar in German woods in May have been allowed to keep it.",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": 100,
+      "title": "Princess Diana's 'revenge dress' sells for nearly $7.2 million",
+      "category": "world",
+      "publishedAt": "2026-12-11T15:10:25.000Z",
+      "summary": "Princess Diana's 'revenge dress' sold at Sotheby's New York for nearly $7.2 million.",
+      "sources": [
+        {
+          "name": "CBS News World",
+          "url": "https://www.cbsnews.com/news/princess-diana-revenge-dress-sold-auction-sothebys/"
+        }
+      ]
+    },
+    {
+      "id": 101,
+      "title": "Indonesia elects new vice president amid probe into alleged spying plot",
+      "category": "world",
+      "publishedAt": "2026-12-11T13:55:39.000Z",
+      "summary": "Indonesia elected a new vice president as President Prabowo consolidates power, while several senior allies of former president Widodo are investigated for allegedly spying on Prabowo's calls.",
+      "sources": [
+        {
+          "name": "NPR World",
+          "url": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot"
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "title": "Long-term study links cannabis use to poorer sleep",
+      "category": "science",
+      "publishedAt": "2026-12-11T13:44:59.000Z",
+      "summary": "A decades-long study using wearable monitors linked marijuana use to more fragmented and less efficient sleep, which users generally did not notice.",
+      "sources": [
+        {
+          "name": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209235648.htm"
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "title": "Starlink no longer relies on Falcon 9; Super Heavy heads to Kennedy",
+      "category": "technology",
+      "publishedAt": "2026-12-11T13:34:23.000Z",
+      "summary": "Starlink launches no longer depend solely on Falcon 9 and a Super Heavy booster is heading to Kennedy Space Center; a French party proposes nationalizing ArianeGroup.",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle/"
+        }
+      ]
+    },
+    {
+      "id": 104,
+      "title": "Study finds AI and humans have complementary creative strengths",
+      "category": "ai",
+      "publishedAt": "2026-12-11T12:54:29.000Z",
+      "summary": "Researchers found AI boosts imagination in creative writing tasks while humans preserve diversity, and that working together they achieved a balance neither reached alone.",
+      "sources": [
+        {
+          "name": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm"
+        }
+      ]
+    },
+    {
+      "id": 105,
+      "title": "Gadi Eisenkot sworn in as Israel's prime minister, replacing Netanyahu",
+      "category": "world",
+      "publishedAt": "2026-12-11T12:14:30.000Z",
+      "summary": "Former military chief Gadi Eisenkot became Israel's prime minister after the Knesset approved his minority coalition government, ending Benjamin Netanyahu's tenure as the country's longest-serving leader. Netanyahu has vowed to bring the new government down.",
+      "sources": [
+        {
+          "name": "NBC News World",
+          "url": "https://www.nbcnews.com/world/middle-east/gadi-eisenkot-key-vote-israels-new-leader-netanyahu-rcna612331"
+        },
+        {
+          "name": "NPR World",
+          "url": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation"
+        }
+      ]
+    },
+    {
+      "id": 106,
+      "title": "Alpha School tests whether AI can teach reading",
+      "category": "ai",
+      "publishedAt": "2026-12-11T11:30:00.000Z",
+      "summary": "Alpha School is using artificial intelligence to teach reading, with early indications it may be effective.",
+      "sources": [
+        {
+          "name": "The 74 Million",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR05vQXVpWW1oX0FsUnFVdnBza01DNnJ4Ykp1ZmpHTkZiZnVVbV9uR25XaGU0Z1lCZk9jZ3drc2VBSG56NFI4cDJzanFaVWk0MmRYUlhLRHdpQ043RnJEYmp2emV2WjYwWThtempESW8xUXo2YWxLdFhGem41TVZvTVVRaHZadXVGQ2pyTEp2Wjh5eHJqZWx6TGtzVFFNV0x6RnJsMWpnTEphcGptTnI4MDUzMnAyQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": 107,
+      "title": "Magnetic storms on red giant Mira spread building blocks of planets",
+      "category": "science",
+      "publishedAt": "2026-12-11T11:19:31.000Z",
+      "summary": "Observations of magnetic storms and a large eruption on the red giant Mira revealed a previously overlooked mechanism for dispersing material that forms stars, planets and life.",
+      "sources": [
+        {
+          "name": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm"
+        }
+      ]
+    },
+    {
+      "id": 108,
+      "title": "AI tools spread into IVF without clear evidence of benefit",
+      "category": "ai",
+      "publishedAt": "2026-12-11T10:00:00.000Z",
+      "summary": "AI is increasingly used in fertility treatment, but it is not yet known whether it improves IVF outcomes.",
+      "sources": [
+        {
+          "name": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/"
+        }
+      ]
+    },
+    {
+      "id": 109,
+      "title": "Four not-quite-breakthroughs that will shape 2027",
+      "category": "technology",
+      "publishedAt": "2026-12-11T10:00:00.000Z",
+      "summary": "MIT Technology Review outlines four technologies short of breakthrough status that it expects to shape 2027.",
+      "sources": [
+        {
+          "name": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/"
+        }
+      ]
+    },
+    {
+      "id": 110,
+      "title": "Police raid former PM Rowley's properties in corruption probe",
+      "category": "tt",
+      "publishedAt": "2026-12-11T06:07:22.000Z",
+      "summary": "Trinidad and Tobago police searched properties of former prime minister Keith Rowley in an investigation linked to party headquarters finances, seizing about TT$2.1 million in cash and firearms.",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSElpUHd0a2tDc2ZXSnotTm5lQ3FPOWRZNGVxSkRNLUt2UklpbjZBbU1zWEVQc2RXOHdTcHZfNEFTRmZGY3NPbTJLakZfWkU1WHV3NVNZbU9PZGU1MlZFNTZ0RV9vRy0yVGxQZWJUWGU0aW95bkptWEladnVTS2M5Wmc3QWxScjRNY2J5V3g0ZDNkS2Z4N2VZa05Hd1dud1VKb2RR?oc=5"
+        },
+        {
+          "name": "Miami Herald",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdUprRHRiWWVsRzJWdUhwd3lZdTBWdkZnLXdpb3R0MzJUQmxtTjNPVGl4S1hfRDFyd05JVXJVUHd0Q09IOVRrZVRsNTZlUDg4bFVMWUFReGtDWWdNZzNmeV8xTnhJdm5uQ0Q2Z1JuTGpUdUdodXUxcTlla3lSTlVYMGhCQVh2YUdITGfSAYoBQVVfeXFMT2J0VDVDSHdzM3NHTFF3T1FFWmRKV0Ixc1otY2QxUHhnSnRLOFA3VzBHbFZSRFhqUFZwYUZkR291ZGc4NEJMVl9jak9ZQWVodEwzQVdWYmpzemZZUWwwTDVDZ0hZX1hFMGVaeVlMYS1sbG1zeDNISWhzMFl4OGlVX09YcWVHcHg3S1VR?oc=5"
+        },
+        {
+          "name": "Caribbean National Weekly",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcUNNdEJ6ZzJhSHYxd2twSnJrYVBIajliVTNvcFdDNkhxVFRKY29ENjN3U2tTLUx3aG9kd3hhbFRjQnlPandXdkVWX19zck0yaXZvQmRiaUpwMXFWODRWQkd0LWtER3ZTUG9JTzRnZndsV3dPWS11SzFUSjBrb2dwLUpXbW5ad19KWkllS0hZZzFDOWxNbGRpZG9OLXJhQnB4bVhOSFJEdmduNjV6WlNIZGpSTlhJQ29paVhiX1JuNmZRU1o1endwbGVDdjF3MU5XdmphMA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": 111,
+      "title": "IDB report examines T&T growth within and beyond energy",
+      "category": "tt",
+      "publishedAt": "2026-12-10T19:50:45.000Z",
+      "summary": "An Inter-American Development Bank report examines Trinidad and Tobago's growth opportunities in and beyond the energy sector.",
+      "sources": [
+        {
+          "name": "IDB | Inter American Development Bank",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSXRlWDlVbm1LUnRZWEZ1M0xjUnBZRVVWRkZBMDRucFUySVhKWm0xcGlzMzVTTUtUd3RqTTd2T2F1QzNicGRxVFBrTGxxQWhrc21sVHo1WnMyQTdoQ3I1MWlndVJ0NDJMYlUxWnJfLXRQeHNWQmU0b1YwTEt3VDl5Um90QlRlbUJmVGNWc0k2Sk5xUjBzcldtaGp6TUJiQmhJZUJPTzU1Z0dEbFVTMHBLNA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": 112,
+      "title": "Nairobi market gives the West's discarded clothes a second life",
+      "category": "world",
+      "publishedAt": "2026-12-10T14:58:59.000Z",
+      "summary": "Clothing donated to charity bins in Western countries is resold as secondhand goods at Nairobi's Gikomba market.",
+      "sources": [
+        {
+          "name": "NPR World",
+          "url": "https://www.npr.org/2026/12/10/g-s1-158199/nairobi-gikomba-secondhand-clothing-market-kenya"
+        }
+      ]
+    },
+    {
+      "id": 113,
+      "title": "Putin touts nuclear arsenal and Ukraine gains at year-end news conference",
+      "category": "world",
+      "publishedAt": "2026-12-10T13:18:59.000Z",
+      "summary": "At his annual marathon news conference, Vladimir Putin claimed Russia has far more battlefield nuclear weapons than NATO and that his forces are advancing in Ukraine, as the war weighs on Russia's economy.",
+      "sources": [
+        {
+          "name": "NPR World",
+          "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference"
+        },
+        {
+          "name": "NBC News World",
+          "url": "https://www.nbcnews.com/world/russia/russia-putin-direct-line-press-conference-ukraine-war-kremlin-rcna613650"
+        }
+      ]
+    },
+    {
+      "id": 114,
+      "title": "Astronomers discover first 'disappearing planet'",
+      "category": "science",
+      "publishedAt": "2026-12-10T12:52:44.000Z",
+      "summary": "A giant, hot exoplanet's orbit is being tilted by an unseen neighbor's gravity, and it will likely stop transiting its star for decades.",
+      "sources": [
+        {
+          "name": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm"
+        }
+      ]
+    },
+    {
+      "id": 115,
+      "title": "3,000-year history of sleep shows insomnia is not new",
+      "category": "science",
+      "publishedAt": "2026-12-10T12:14:59.000Z",
+      "summary": "Researchers reviewing 3,000 years of sleep history found ancestors also struggled with insomnia and used a range of remedies.",
+      "sources": [
+        {
+          "name": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm"
+        }
+      ]
+    },
+    {
+      "id": 116,
+      "title": "Europa Clipper captures views of Earth during flyby",
+      "category": "science",
+      "publishedAt": "2026-12-10T12:01:33.000Z",
+      "summary": "NASA's Europa Clipper captured infrared and crescent images of Earth during a gravity-assist flyby that also tested its instruments for studying Europa.",
+      "sources": [
+        {
+          "name": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm"
+        }
+      ]
+    },
+    {
+      "id": 117,
+      "title": "Light-treated spirulina produces active vitamin B12",
+      "category": "science",
+      "publishedAt": "2026-12-10T11:35:19.000Z",
+      "summary": "Scientists manipulated light conditions to make spirulina a source of biologically active vitamin B12 comparable to beef.",
+      "sources": [
+        {
+          "name": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209014632.htm"
+        }
+      ]
+    },
+    {
+      "id": 118,
+      "title": "What happens to gas stations as drivers switch to EVs",
+      "category": "technology",
+      "publishedAt": "2026-12-10T11:00:00.000Z",
+      "summary": "Researchers examine how many gas stations will be needed as most drivers move to electric vehicles.",
+      "sources": [
+        {
+          "name": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/"
+        }
+      ]
+    },
+    {
+      "id": 119,
+      "title": "Deepest explosive undersea eruptions found in Mariana Trench",
+      "category": "science",
+      "publishedAt": "2026-12-10T03:10:07.000Z",
+      "summary": "A robotic submarine expedition found volcanic rocks indicating the deepest explosive underwater eruptions ever recorded, in a location considered unfavorable for magma formation.",
+      "sources": [
+        {
+          "name": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm"
+        }
+      ]
+    },
+    {
+      "id": 120,
+      "title": "AI analysis of Reddit posts flags possible Ozempic side effects",
+      "category": "science",
+      "publishedAt": "2026-12-10T01:15:44.000Z",
+      "summary": "Researchers used AI to analyze over 400,000 Reddit posts and identified potentially overlooked symptoms among users of GLP-1 drugs, including menstrual irregularities, chills and hot flashes.",
+      "sources": [
+        {
+          "name": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209015451.htm"
+        }
+      ]
+    },
+    {
+      "id": 121,
+      "title": "T&T and Jamaica downgraded in global civic freedoms report",
+      "category": "tt",
+      "publishedAt": "2026-12-09T19:30:54.000Z",
+      "summary": "Trinidad and Tobago and Jamaica were downgraded in a global report on civic freedoms.",
+      "sources": [
+        {
+          "name": "Caribbean National Weekly",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbGF6YWFYM1pkZ054V3paRkdVRGM0bzExUmMzaWNGd3VxVUJkYUdQXzY3SzBFNEl6VlltVUlsNElIbG94cnVWUjBVdnBLZzkyYndXSGJBT0FOMzU1c0JJWFFGOUZJaEpOYUZpVk5McEhiTTMtcTN5MVFNQ3lQeElMa3RkMGY3dTNsQTRJUU1vU2tsQ20tQ00tVGN1ZDlUekFEWGxzNlYyV0NRcFZUbHBOYVB2dEpRQ00?oc=5"
+        }
+      ]
+    },
+    {
+      "id": 122,
+      "title": "T&T on heightened alert after denying entry to dozens of Haitians",
+      "category": "tt",
+      "publishedAt": "2026-12-09T18:03:00.000Z",
+      "summary": "Trinidad and Tobago is on heightened alert after denying entry to dozens of Haitian nationals.",
+      "sources": [
+        {
+          "name": "Miami Herald",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdlpHLTVlU0FXVXlQQ2hfU3VTcnRFUTV3b1FiQWZ2clM2TEM3RXF1aElWUzhSTXQ1b1ByUTd0T1lucVhSUUJ5VmFMZFc2WmVIMGR1ajRVU1lHbk9qVEh6UlFXb2VoUFR2ZHZwVHR0WG84dmNjaU9aYXc2UXc1NGpWQ1pfM3c5aVFGd1VZZkh4UXRPQdIBkgFBVV95cUxQUmRzYkdvRXlNWjMzQlZzZWV1N1ByYjJHcnluSmEzcnNUTmxyelU0d3JoTVk2MTFEU2hpQU1PTzA4SEVRUnJ2bXBmczJ0aUpmNDZuLVNFT3BDNC1KNkdxQnc4SEVDN0ZIck9rbGRpSTVabDducXIyV3JwV1hSX0NBUUtsdUlDd25PSXFjdWRpTVB2UQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": 123,
+      "title": "AI helps partially solve Yang-Mills Millennium Problem",
+      "category": "ai",
+      "publishedAt": "2026-12-09T17:05:25.000Z",
+      "summary": "Two AI-assisted breakthroughs have partially solved the Yang-Mills Millennium Problem in quantum field theory, reviving a dormant area of mathematical physics.",
+      "sources": [
+        {
+          "name": "Quanta Magazine",
+          "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/"
+        }
+      ]
+    }
+  ]
+}
